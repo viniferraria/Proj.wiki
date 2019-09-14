@@ -22,7 +22,7 @@ Sendo os agentes:
    4. **2º Secretário:** Gislene dos Santos
    5. **1º Tesoureiro:** Ivanildo Gomes da Silva
    6. **2º Tesoureiro:** Beatriz Silva de Carvalho
-3. 1. Conselho Fiscal:
+3. 1. **Conselho Fiscal:**
    2. **Conselheiro Fiscal:** Angelina Neves Viana
    3. **Conselheiro Fiscal:** Marcos dos Santos Vale
    4. **Conselheiro Fiscal:** Viviane Araújo Passos
