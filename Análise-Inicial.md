@@ -1,3 +1,5 @@
+# Análise Inicial
+
 Em reunião realizada com a ONG foi mencionado a dificuldade de se coletar/levantar informações sobre as atividades realizadas para os associados.
 Para solucionar esse problema a ONG gostaria que fosse criada uma carteira de identificação para os conviventes através da utilização de um QR Code. Para a criação dessa carteira seriam necessárias as seguintes informações:
 * Nome;
@@ -5,10 +7,10 @@ Para solucionar esse problema a ONG gostaria que fosse criada uma carteira de id
 * Nascimento;
 
 O processo inicial para entrar na ONG pela primeira vez com a implementação do QR Code consistiria em:
-1. Abordagem pelos Orientadores
-2. Triagem através do **PIA**(Plano Individual de Atendimento)
-3. Emissão da carteira de identificação
-4. Geração do QR Code
+1. Abordagem pelos Orientadores.
+2. Triagem através do **PIA**(Plano Individual de Atendimento).
+3. Emissão da carteira de identificação.
+4. Geração do QR Code.
 Após esses passos o associado já pode utilizar o centro e participar de suas atividades.
 
 A carteira de identificação não é necessária para utilizar os serviços disponibilizados, entretanto, aqueles que forem **associados **terão atendimento preferencial.
@@ -24,9 +26,12 @@ Dentre os serviços oferecidos pela ONG estão:
 8. Biblioteca - Os livros não podem deixar o centro sendo o prazo de devolução, há bloqueio caso o livro não seja devolvido e somente os associados podem utilizar os serviços da biblioteca.
 
 A ONG deseja ter maior discernimento e controle sobre os serviços oferecidos através de um aplicativo/site que realizasse a leitura do QR Code na carteira de identificação do associado ou no caso do não associado um QR Code temporário na entrada e saída dos serviços onde há restrição de vagas disponíveis, dessa maneira seria mais fácil contar quantas vagas estão restando.
-Durante a leitura do QR Code do convivente será necessário mostrar se o mesmo está utilizando o serviço pela primeira vez, se há algum bloqueio na biblioteca ou se há algum tipo de restrição. Caso haja algum tipo de restrição para o mesmo é preciso informar a ocorrência na qual a restrição está associada(data, local, se foi durante alguma atividade realizada pela ONG,  se envolve outro convivente, se a restrição é parcial ou total). **Somente haverá restrição total caso o atendido esteja envolvido em algum tipo de agressão.
+
+Durante a leitura do QR Code do convivente será necessário mostrar se o mesmo está utilizando o serviço pela primeira vez, se há algum bloqueio na biblioteca ou se há algum tipo de restrição. Caso haja algum tipo de restrição para o mesmo é preciso informar a ocorrência na qual a restrição está associada(data, local, se foi durante alguma atividade realizada pela ONG,  se envolve outro convivente, se a restrição é parcial ou total). 
+**Somente haverá restrição total caso o atendido esteja envolvido em algum tipo de agressão.**
+
 Além da carteira de identificação e controle sobre os serviços oferecidos a ONG também que sejam desenvolvidos:
 * Inventário das doações recebidas com a identificação de quem pegou.
 * Controle do acervo da biblioteca contendo informações de disponibilidade de livros, de quem pegou o livro, quando e como foram feitas as devoluções e se há algum bloqueio do convivente.
-* Contagem **mensal** e **diária ** dos serviços disponibilizados.
+* Contagem **mensal** e **diária** dos serviços disponibilizados.
 
