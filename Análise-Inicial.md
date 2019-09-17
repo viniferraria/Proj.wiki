@@ -8,7 +8,7 @@ Para solucionar esse problema a ONG gostaria que fosse criada uma **carteira de 
 
 O processo inicial para entrar na ONG pela primeira vez com a implementação do QR Code consistiria em:
 1. Abordagem pelos Orientadores.
-2. Triagem através do **PIA**(Plano Individual de Atendimento).
+2. Triagem através do **PIA** (Plano Individual de Atendimento).
 3. Emissão da carteira de identificação.
 4. Geração do QR Code.
 Após esses passos o associado já pode utilizar o centro e participar de suas atividades.
