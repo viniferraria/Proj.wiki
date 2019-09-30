@@ -1,7 +1,5 @@
 <h1>Projeto de software</h1>
 
-
-<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;A ONG atua no segmento do mercado voltado para o empreendedorismo social, seu objetivo é contribuir, desenvolver e empreender culturas sócio educacionais visando o resgate da dignidade das famílias, fazendo com que haja uma menor exclusão social. Através de parcerias e intercâmbios(tanto do setor público quanto do setor privado) a mesma aspira ser referência e modelo nas ações de reversão de quadros de exclusão sócio educacional, cultural e profissionalizante com a finalidade de construir e fortalecer uma sociedade mais digna.
 Na base de seus valores e compromissos estão a sustentabilidade, ética, redes e transparência.
 Sua estrutura está atualmente dividida em:
