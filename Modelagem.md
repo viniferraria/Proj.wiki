@@ -4,4 +4,4 @@
 
 <h2> Diagrama de classe</h2>
 
-![diagrama_classe](https://user-images.githubusercontent.com/39192461/65931351-b7a88e80-e3df-11e9-8b9f-cbc00d15d7f3.png)
+![diagrama_classe (1)](https://user-images.githubusercontent.com/39192461/66536211-87a16f80-eaf2-11e9-9673-13ef81564af7.png)
