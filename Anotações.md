@@ -34,15 +34,6 @@ Além da carteira de identificação e controle sobre os serviços oferecidos a 
 * Inventário das doações recebidas com a identificação de quem pegou.
 * Controle do acervo da biblioteca contendo informações de disponibilidade de livros, de quem pegou o livro, quando e como foram feitas as devoluções e se há algum bloqueio do convivente.
 * Contagem **mensal** e **diária** dos serviços disponibilizados.
-<h1>Projeto de software</h1>
-
-<h2>
- <b>
-  Projeto realizado pelos alunos Vinícius Amendoeira Ferraria, Matheus Amendoeira Ferraria e Kaique Juvencio com a finalidade de relacionar os conceitos estudados sobre classes  orientação a 
-  objetos (OOP) aos processos e complicações apresentadas pela ONG.
- </b>
-</h2>
-
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;A ONG atua no segmento do mercado voltado para o empreendedorismo social, seu objetivo é contribuir, desenvolver e empreender culturas sócio educacionais visando o resgate da dignidade das famílias, fazendo com que haja uma menor exclusão social. Através de parcerias e intercâmbios(tanto do setor público quanto do setor privado) a mesma aspira ser referência e modelo nas ações de reversão de quadros de exclusão sócio educacional, cultural e profissionalizante com a finalidade de construir e fortalecer uma sociedade mais digna.
 Na base de seus valores e compromissos estão a sustentabilidade, ética, redes e transparência.
