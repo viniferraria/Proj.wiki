@@ -4,4 +4,4 @@
 
 <h1> Diagrama de Classes de Domínio- Atualizado </h1>
 
-![diagrama_classe](https://user-images.githubusercontent.com/39192461/67446857-59d72300-f5e8-11e9-9756-047b5170fa9a.jpg)
+![diagrama_classe_revised1](https://user-images.githubusercontent.com/39192461/68024560-34ea4c00-fc89-11e9-9a25-99a4399f274d.png)
