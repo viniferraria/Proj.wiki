@@ -1,8 +1,8 @@
-Regras de Negócio
+<h4><strong>Regras de Negócio</strong></h4>
 <table style="width:100%">
     <tr>
         <th>Número</th>
-        <th>Regras de Negócio</th>
+        <th>Regra de Negócio</th>
     </tr>
     <tr>
         <td>RN1</td>
@@ -44,11 +44,11 @@ Regras de Negócio
     </tr>
 </table>
 <br></br>
-Caso de Uso Cadastrar Convivente - Voluntário
+<h4>Caso de Uso Cadastrar Convivente - Voluntário</h4>
 <table style="width:100%">
     <tr>
         <th>Identificador</th>
-        <th>UC001</th>
+        <th><strong>UC001</strong></th>
     </tr>
     <tr>
         <td>Nome</td>
@@ -88,63 +88,63 @@ Caso de Uso Cadastrar Convivente - Voluntário
     </tr>
 </table>
 <br></br>
-Caso Específico 2
+<h4>Caso de Uso Registrar utilização do serviço - Voluntário</h4>
 <table style="width:100%">
     <tr>
         <th>Identificador</th>
-        <th>UC002</th>
+        <th><strong>UC002</strong></th>
     </tr>
     <tr>
         <td>Nome</td>
-        <td>Preencher</td>
+        <td>Registrar utilização do serviço</td>
     </tr>
     <tr>
         <td>Atores</td>
-        <td>Preencher</td>
+        <td>Voluntário</td>
     </tr>
     <tr>
         <td>Sumário</td>
-        <td>Preencher</td>
+        <td>Permite o acesso do convivente e/ou não associado aos serviços da ONG, no caso dos conviventes é realizado a leitura do QR Code fazendo com que a quantidade de vagas diminua, enquanto no caso do não associado o registro da utilização é realizando manualmente assim como à redução na quantidade de vagas disponíveis para o serviço</td>
     </tr>
     <tr>
         <td>Complexidade</td>
-        <td>Preencher</td>
+        <td>Alta</td>
     </tr>
     <tr>
         <td>Regras de Negócio</td>
-        <td>Preencher</td>
+        <td>RN3, RN4 e RN8</td>
     </tr>
     <tr>
         <td>Pré-condições</td>
-        <td>Preencher</td>
+        <td>É necessário que o convinte não tenha nenhum tipo de restrição</td>
     </tr>
     <tr>
         <td>Pós-condições</td>
-        <td>Preencher</td>
+        <td>Liberado o acesso para o convivente/não associado para os serviços disponibilizados pela ONG</td>
     </tr>
     <tr>
         <td>Pontos de Inclusão</td>
-        <td>Preencher</td>
+        <td>Decresce a quantidade de vagas disponíveis</td>
     </tr>
     <tr>
         <td>Pontos de Extensão</td>
-        <td>Preencher</td>
+        <td>Realiza leitura de QR Code</td>
     </tr>
 </table>
 <br></br>
-Caso Específico 3
+<h4>Caso de Uso Prover Biblioteca - Voluntário</h4>
 <table style="width:100%">
     <tr>
         <th>Identificador</th>
-        <th>UC003</th>
+        <th><strong>UC003</strong></th>
     </tr>
     <tr>
         <td>Nome</td>
-        <td>Preencher</td>
+        <td>Prover Biblioteca</td>
     </tr>
     <tr>
         <td>Atores</td>
-        <td>Preencher</td>
+        <td>Voluntário</td>
     </tr>
     <tr>
         <td>Sumário</td>
