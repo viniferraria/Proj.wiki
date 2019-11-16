@@ -44,7 +44,7 @@ Regras de Negócio
     </tr>
 </table>
 <br></br>
-Caso Específico 1
+Caso de Uso Cadastrar Convivente - Voluntário
 <table style="width:100%">
     <tr>
         <th>Identificador</th>
@@ -52,39 +52,39 @@ Caso Específico 1
     </tr>
     <tr>
         <td>Nome</td>
-        <td>Preencher</td>
+        <td><strong>Cadastrar Convivente<strong></td>
     </tr>
     <tr>
         <td>Atores</td>
-        <td>Preencher</td>
+        <td>Voluntário</td>
     </tr>
     <tr>
         <td>Sumário</td>
-        <td>Preencher</td>
+        <td>Realiza o cadastro do convivente no sistema da ONG, emite a carteira de identificação e gera o QR code</td>
     </tr>
     <tr>
         <td>Complexidade</td>
-        <td>Preencher</td>
+        <td>Alta</td>
     </tr>
     <tr>
         <td>Regras de Negócio</td>
-        <td>Preencher</td>
+        <td>RN1 e RN2</td>
     </tr>
     <tr>
         <td>Pré-condições</td>
-        <td>Preencher</td>
+        <td>Nome, Nome da Mãe e nascimento</td>
     </tr>
     <tr>
-        <td>Pós-condição</td>
-        <td>Preencher</td>
+        <td>Pós-condições</td>
+        <td>Cadastro realizado com emissão da carteirinha de identificação e geração do QR Code</td>
     </tr>
     <tr>
         <td>Pontos de Inclusão</td>
-        <td>Preencher</td>
+        <td>Emite a carteirinha de identificação</td>
     </tr>
     <tr>
         <td>Pontos de Extensão</td>
-        <td>Preencher</td>
+        <td>Não há</td>
     </tr>
 </table>
 <br></br>
@@ -119,7 +119,7 @@ Caso Específico 2
         <td>Preencher</td>
     </tr>
     <tr>
-        <td>Pós-condição</td>
+        <td>Pós-condições</td>
         <td>Preencher</td>
     </tr>
     <tr>
@@ -163,7 +163,7 @@ Caso Específico 3
         <td>Preencher</td>
     </tr>
     <tr>
-        <td>Pós-condição</td>
+        <td>Pós-condições</td>
         <td>Preencher</td>
     </tr>
     <tr>
