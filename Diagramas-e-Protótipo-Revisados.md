@@ -139,7 +139,7 @@
 <br></br>
 <table style="width:100%">
     <tr>
-        <th colspan="2">Fluxo Alternativo - Passo 3 - Não foram preenchidas todas informações necessárias</th>
+        <th colspan="2">Fluxo Alternativo - Passo 3 - Não foram preenchidas todas as informações necessárias</th>
     </tr>
     <tr>
         <td><strong>Ações do Ator</strong></td>
