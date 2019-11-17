@@ -115,6 +115,6 @@
     </tr>
     <tr>
         <td><strong>5.</strong>Funcionário preenche as informações que ficaram faltando</td>
-        <td><strong>6.</strong>Sistema continua no passo 4</td>
+        <td><strong>6.</strong>Sistema continua no passo 3</td>
     </tr>
 </table>
