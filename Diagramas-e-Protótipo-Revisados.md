@@ -38,7 +38,7 @@
     </tr>
 </table>
 <br></br>
-<h4>Caso de Uso Cadastrar Convivente - Voluntário</h4>
+<h4>Caso de Uso Cadastrar Convivente - Funcionário</h4>
 <table style="width:100%">
     <tr>
         <th>Identificador</th>
@@ -50,7 +50,7 @@
     </tr>
     <tr>
         <td>Atores</td>
-        <td>Voluntário</td>
+        <td>Funcionário</td>
     </tr>
     <tr>
         <td>Sumário</td>
@@ -92,12 +92,12 @@
         <td><strong>Ações do Sistema</strong></td>
     </tr>
     <tr>
-        <td><strong>1.</strong>Voluntário recolhe as informações do não-associado</td>
+        <td><strong>1.</strong>Funcionário recolhe as informações do não-associado</td>
         <td><strong>3.</strong>Sistema busca e valida através das informações inseridas se já existe um convivente cadastrado com essas
             informações</td>
     </tr>
     <tr>
-        <td><strong>2.</strong>Voluntário preenche os campos com as informações do não-associado</td>
+        <td><strong>2.</strong>Funcionário preenche os campos com as informações do não-associado</td>
         <td><strong>4.</strong>Sistema concluí o cadastro</td>
     </tr>
     <tr>
@@ -113,7 +113,7 @@
         <td><strong>7.</strong>Sistema gera o QR code</td>
     </tr>
     <tr>
-        <td><strong>8.</strong>Voluntário entrega a carteirinha e QR code ao Convivente</td>
+        <td><strong>8.</strong>Funcionário entrega a carteirinha e QR code ao Convivente</td>
         <td></td>
     </tr>
 </table>
@@ -154,13 +154,13 @@
         <td><strong>4.</strong>Sistema retorna para tela de cadastro e destaca as informações necessárias que não foram preenchidas</td>
     </tr>
     <tr>
-        <td><strong>5.</strong>Voluntário preenche as informações que ficaram faltando</td>
+        <td><strong>5.</strong>Funcionário preenche as informações que ficaram faltando</td>
         <td><strong>6.</strong>Sistema continua no passo 4</td>
     </tr>
 </table>
 
 <br></br>
-<h4>Caso de Uso Registrar utilização do serviço - Voluntário</h4>
+<h4>Caso de Uso Registrar utilização do serviço - Funcionário</h4>
 <table style="width:100%">
     <tr>
         <th>Identificador</th>
@@ -172,7 +172,7 @@
     </tr>
     <tr>
         <td>Atores</td>
-        <td>Voluntário</td>
+        <td>Funcionário</td>
     </tr>
     <tr>
         <td>Sumário</td>
@@ -209,7 +209,7 @@
 
 
 <br></br>
-<h4>Caso de Uso Prover Biblioteca - Voluntário</h4>
+<h4>Caso de Uso Prover Biblioteca - Funcionário</h4>
 <table style="width:100%">
     <tr>
         <th>Identificador</th>
@@ -221,7 +221,7 @@
     </tr>
     <tr>
         <td>Atores</td>
-        <td>Voluntário</td>
+        <td>Funcionário</td>
     </tr>
     <tr>
         <td>Sumário</td>
@@ -237,7 +237,7 @@
     </tr>
     <tr>
         <td>Pré-condições</td>
-        <td>É necessário que o voluntário tenha acesso ao sistema da biblioteca</td>
+        <td>É necessário que o funcionário tenha acesso ao sistema da biblioteca</td>
     </tr>
     <tr>
         <td>Pós-condições</td>
