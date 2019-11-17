@@ -41,7 +41,7 @@
         <td>Não há</td>
     </tr>
 </table>
-<br></br>
+<br>
 
 <table style="width:100%">
     <tr>
@@ -81,7 +81,7 @@
 
 ![Diagrama de Sequência - Fluxo Principal](https://user-images.githubusercontent.com/37910467/69013139-8ec26580-095b-11ea-8c1e-4a29ac6a6fbb.jpg)
 
-<br></br>
+<br>
 
 <table style="width:100%">
     <tr>
@@ -105,7 +105,7 @@
 
 ![Fluxo Alternativo - Passo 3 - Convivente já cadastrado](https://user-images.githubusercontent.com/37910467/69013199-40619680-095c-11ea-9b34-93a70d2686e5.jpg)
 
-<br></br>
+<br>
 
 <table style="width:100%">
     <tr>
@@ -133,6 +133,6 @@
 
 ![Fluxo Alternativo - Passo 3 - Não foram preenchidas todas as informações necessárias](https://user-images.githubusercontent.com/37910467/69013127-60448a80-095b-11ea-8da0-5b167258938c.jpg)
 
-<br></br>
+<br>
 
 <h4>Diagrama de Classes do Projeto</h4>
