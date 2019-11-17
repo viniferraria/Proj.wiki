@@ -132,3 +132,7 @@
 <h4>Diagrama de Sequência - Fluxo Alternativo - Passo 3 - Não foram preenchidas todas as informações necessárias</h4>
 
 ![Fluxo Alternativo - Passo 3 - Não foram preenchidas todas as informações necessárias](https://user-images.githubusercontent.com/37910467/69013127-60448a80-095b-11ea-8da0-5b167258938c.jpg)
+
+<br></br>
+
+<h4>Diagrama de Classes do Projeto</h4>
