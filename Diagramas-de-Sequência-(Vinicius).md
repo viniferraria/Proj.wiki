@@ -43,7 +43,7 @@
 </table>
 <br></br>
 
-<img src="Proj/sequencia_vinicius/sequencia.png"/>
+<img src="/Proj/sequencia_vinicius/sequencia.png">
 
 
 
