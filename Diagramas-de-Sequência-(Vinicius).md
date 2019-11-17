@@ -78,7 +78,7 @@
 ***
 <table>
 <tr>
-      <th colspan="2">Fluxo Alternativo - Associado sem identificação</th>
+      <th colspan="2">Fluxo Alternativo - Associado sem carteirinha</th>
 </tr>
 <tr>
    <th>Ações do ator</th>
@@ -96,12 +96,7 @@
 
 <tr>
    <td></td>
-   <td>4.Sistema verifica se associado possui disponibilidade para o serviço.</td>
-</tr>
-
-<tr>
-   <td></td>
-   <td>5.Sistema diminui a quantidade disponível do serviço e atribui o limite ao associado.</td>
+   <td>4.Continua no passo 4 do fluxo principal.</td>
 </tr>
 </table>
 
@@ -117,7 +112,7 @@
    <th>Ações do sistema</th>
 </tr>
 <tr>
-   <td>1.Funcionário passa para o sistema o serviço foi consumido.</td>
+   <td>1.Funcionário passa para o sistema o serviço que foi consumido.</td>
    <td>2.Sistema diminui a quantidade disponível do serviço consumido.</td>
 </tr>
 
