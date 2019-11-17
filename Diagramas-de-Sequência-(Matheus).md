@@ -77,6 +77,10 @@
         <td></td>
     </tr>
 </table>
+<h4> Diagrama de Sequência - Fluxo Principal</h4>
+
+![Diagrama de Sequência - Fluxo Principal](https://user-images.githubusercontent.com/37910467/69013139-8ec26580-095b-11ea-8c1e-4a29ac6a6fbb.jpg)
+
 <br></br>
 
 <table style="width:100%">
@@ -96,7 +100,13 @@
         <td><strong>4.</strong>Sistema volta para a tela de cadastro e solicita novas informações</td>
     </tr>
 </table>
+
+<h4>Diagrama de sequência - Fluxo Alternativo - Passo 3 - Convivente já cadastrado</h4>
+
+![Fluxo Alternativo - Passo 3 - Convivente já cadastrado](https://user-images.githubusercontent.com/37910467/69013199-40619680-095c-11ea-9b34-93a70d2686e5.jpg)
+
 <br></br>
+
 <table style="width:100%">
     <tr>
         <th colspan="2">Fluxo Alternativo - Passo 3 - Não foram preenchidas todas as informações necessárias</th>
@@ -118,5 +128,7 @@
         <td><strong>6.</strong>Sistema continua no passo 3</td>
     </tr>
 </table>
+
+<h4>Diagrama de Sequência - Fluxo Alternativo - Passo 3 - Não foram preenchidas todas as informações necessárias</h4>
 
 ![Fluxo Alternativo - Passo 3 - Não foram preenchidas todas as informações necessárias](https://user-images.githubusercontent.com/37910467/69013127-60448a80-095b-11ea-8da0-5b167258938c.jpg)
