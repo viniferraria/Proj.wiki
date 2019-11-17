@@ -69,11 +69,16 @@
 
 <tr>
    <td></td>
-   <td>5. Sistema diminui a quantidade disponível do serviço e atribui o limite ao associado.</td>
+   <td>5. Sistema verifica se associado possui restrições.</td>
+</tr>
+
+<tr>
+   <td></td>
+   <td>6. Sistema diminui a quantidade disponível do serviço e atribui o limite ao associado.</td>
 </tr>
 </table>
 
-![sequencia](https://user-images.githubusercontent.com/39192461/69013076-eca27d80-095a-11ea-87c3-e3c6b91ca3f3.png)
+![sequencia](https://user-images.githubusercontent.com/39192461/69015475-f7690c80-0972-11ea-9740-e7dbcc7e4a67.png)
 
 ***
 <table>
@@ -100,7 +105,7 @@
 </tr>
 </table>
 
-![diagrama2](https://user-images.githubusercontent.com/39192461/69013084-fcba5d00-095a-11ea-8116-14ab24d0460d.png)
+![diagrama2](https://user-images.githubusercontent.com/39192461/69015193-6ee96c80-0970-11ea-9d76-dd16886dcfe2.png)
 
 ***
 <table>
@@ -120,5 +125,7 @@
 
 ![diagrama3](https://user-images.githubusercontent.com/39192461/69013088-05ab2e80-095b-11ea-9183-40039ac880ba.png)
 
+***
+![dominio](https://user-images.githubusercontent.com/39192461/69015442-8f1a2b00-0972-11ea-9529-cd9a05ccfd18.png)
 
 
