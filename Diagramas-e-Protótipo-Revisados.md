@@ -217,7 +217,7 @@
     </tr>
     <tr>
         <td>Nome</td>
-        <td><strong>Prover Biblioteca</strong></td>
+        <td><strong>Provê Biblioteca</strong></td>
     </tr>
     <tr>
         <td>Atores</td>
