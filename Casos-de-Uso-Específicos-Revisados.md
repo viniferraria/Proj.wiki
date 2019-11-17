@@ -37,7 +37,7 @@
         <td>Em caso de agressões e/ou casos extremos o associado terá uma restrição aplicada a seu acesso e a todos os serviços disponibilizados pela ONG, junto à restrição devem ser armazenados o motivo e o tempo da restrição</td>
     </tr>
 </table>
-<br></br>
+<br>
 <h4>Caso de Uso Cadastra Convivente - Funcionário</h4>
 <table style="width:100%">
     <tr>
@@ -81,7 +81,7 @@
         <td>Não há</td>
     </tr>
 </table>
-<br></br>
+<br>
 <h4>Caso de Uso Registra utilização do serviço - Funcionário</h4>
 <table style="width:100%">
     <tr>
@@ -130,7 +130,7 @@
 
 
 
-<br></br>
+<br>
 <h4>Caso de Uso Provê Biblioteca - Funcionário</h4>
 <table style="width:100%">
     <tr>
@@ -174,4 +174,4 @@
         <td>Registro empréstimo do livro, Extende empréstimo e Registra devolução</td>
     </tr>
 </table>
-<br></br>
+<br>
