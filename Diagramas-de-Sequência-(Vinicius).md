@@ -45,13 +45,31 @@
 
 <table>
 <tr>
-      <th width=100%>Fluxo Principal</th>
+      <th colspan="2">Fluxo Principal</th>
 </tr>
 <tr>
    <th>Ações do ator</th>
    <th>Ações do sistema</th>
 </tr>
+<tr>
+   <td>1.Ator realiza a leitura do QR Code da carteirinha do associado.</td>
+   <td>2.Sistema procura pelo código no sistema.</td>
+</tr>
 
+<tr>
+   <td></td>
+   <td>3.Sistema encontra associado.</td>
+</tr>
+
+<tr>
+   <td></td>
+   <td>4.Sistema verifica se associado possui limite para o serviço.</td>
+</tr>
+
+<tr>
+   <td></td>
+   <td>5.Sistema diminui a quantidade do total de serviços e atribui limite atingido ao associado.</td>
+</tr>
 </table>
 
 
