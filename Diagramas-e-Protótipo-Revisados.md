@@ -133,7 +133,7 @@
     </tr>
     <tr>
         <td><strong></strong></td>
-        <td><strong>4.</strong>Sistema volta a tela de cadastro e solicita novas informações</td>
+        <td><strong>4.</strong>Sistema volta para a tela de cadastro e solicita novas informações</td>
     </tr>
 </table>
 <br></br>
