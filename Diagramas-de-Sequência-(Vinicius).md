@@ -43,6 +43,18 @@
 </table>
 <br></br>
 
+<table>
+<tr>
+      <th width=100%>Fluxo Principal</th>
+</tr>
+<tr>
+   <th>Ações do ator</th>
+   <th>Ações do sistema</th>
+</tr>
+
+</table>
+
+
 ![sequencia](https://user-images.githubusercontent.com/39192461/69013076-eca27d80-095a-11ea-87c3-e3c6b91ca3f3.png)
 ![diagrama2](https://user-images.githubusercontent.com/39192461/69013084-fcba5d00-095a-11ea-8116-14ab24d0460d.png)
 ![diagrama3](https://user-images.githubusercontent.com/39192461/69013088-05ab2e80-095b-11ea-9183-40039ac880ba.png)
