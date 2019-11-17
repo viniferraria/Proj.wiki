@@ -38,7 +38,7 @@
     </tr>
 </table>
 <br></br>
-<h4>Caso de Uso Cadastrar Convivente - Funcionário</h4>
+<h4>Caso de Uso Cadastra Convivente - Funcionário</h4>
 <table style="width:100%">
     <tr>
         <th>Identificador</th>
@@ -46,7 +46,7 @@
     </tr>
     <tr>
         <td>Nome</td>
-        <td><strong>Cadastrar Convivente<strong></td>
+        <td><strong>Cadastra Convivente<strong></td>
     </tr>
     <tr>
         <td>Atores</td>
@@ -160,7 +160,7 @@
 </table>
 
 <br></br>
-<h4>Caso de Uso Registrar utilização do serviço - Funcionário</h4>
+<h4>Caso de Uso Registra utilização do serviço - Funcionário</h4>
 <table style="width:100%">
     <tr>
         <th>Identificador</th>
@@ -168,7 +168,7 @@
     </tr>
     <tr>
         <td>Nome</td>
-        <td>Registrar utilização do serviço</td>
+        <td>Registra utilização do serviço</td>
     </tr>
     <tr>
         <td>Atores</td>
@@ -209,7 +209,7 @@
 
 
 <br></br>
-<h4>Caso de Uso Prover Biblioteca - Funcionário</h4>
+<h4>Caso de Uso Provê Biblioteca - Funcionário</h4>
 <table style="width:100%">
     <tr>
         <th>Identificador</th>
