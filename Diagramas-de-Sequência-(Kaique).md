@@ -112,3 +112,6 @@
         <td><strong>7.</strong>Sistema solicita código de um novo livro</td>
     </tr>
 </table><br><br>
+![diagrama_dominio](https://user-images.githubusercontent.com/39711228/69016364-744cb400-097c-11ea-846f-6f85909fd45a.jpg)
+![Uploading fluxo_alternativo_cliente_restrito.jpg…]()
+![Uploading fluxo_alternativo_livro_indisponivel.jpg…]()
