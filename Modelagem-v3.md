@@ -6,5 +6,5 @@
 
 <h2>Diagrama de Domínio Atualizado</h2>
 
-![Diagrama_Domínio](https://user-images.githubusercontent.com/37910467/69014203-93d8e200-0966-11ea-83cc-9e2a329ba1ac.jpg)
+![Diagrama_Domínio (1)](https://user-images.githubusercontent.com/37910467/69014212-b23edd80-0966-11ea-83fc-9d84b976d547.jpg)
 
