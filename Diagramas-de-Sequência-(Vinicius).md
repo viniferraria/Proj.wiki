@@ -41,3 +41,4 @@
         <td>Realiza leitura de QR Code</td>
     </tr>
 </table>
+<br></br>
