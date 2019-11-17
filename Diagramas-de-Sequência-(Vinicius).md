@@ -53,23 +53,23 @@
    <th>Ações do sistema</th>
 </tr>
 <tr>
-   <td>1.Funcionário realiza a leitura do QR Code da carteirinha do associado.</td>
-   <td>2.Sistema procura pelo código no sistema.</td>
+   <td>1. Funcionário realiza a leitura do QR Code da carteirinha do associado.</td>
+   <td>2. Sistema procura pelo código no sistema.</td>
 </tr>
 
 <tr>
    <td></td>
-   <td>3.Sistema encontra associado.</td>
+   <td>3. Sistema encontra associado.</td>
 </tr>
 
 <tr>
    <td></td>
-   <td>4.Sistema verifica se associado possui disponibilidade para o serviço.</td>
+   <td>4. Sistema verifica se associado possui disponibilidade para o serviço.</td>
 </tr>
 
 <tr>
    <td></td>
-   <td>5.Sistema diminui a quantidade disponível do serviço e atribui o limite ao associado.</td>
+   <td>5. Sistema diminui a quantidade disponível do serviço e atribui o limite ao associado.</td>
 </tr>
 </table>
 
@@ -85,18 +85,18 @@
    <th>Ações do sistema</th>
 </tr>
 <tr>
-   <td>1.Funcionário realiza a busca do associado através do nome.</td>
-   <td>2.Sistema procura pelo nome no sistema.</td>
+   <td>1. Funcionário realiza a busca do associado através do nome.</td>
+   <td>2. Sistema procura pelo nome no sistema.</td>
 </tr>
 
 <tr>
    <td></td>
-   <td>3.Sistema encontra associado.</td>
+   <td>3. Sistema encontra associado.</td>
 </tr>
 
 <tr>
    <td></td>
-   <td>4.Continua no passo 4 do fluxo principal.</td>
+   <td>4. Sistema continua no passo 4.</td>
 </tr>
 </table>
 
@@ -112,8 +112,8 @@
    <th>Ações do sistema</th>
 </tr>
 <tr>
-   <td>1.Funcionário passa para o sistema o serviço que foi consumido.</td>
-   <td>2.Sistema diminui a quantidade disponível do serviço consumido.</td>
+   <td>1. Funcionário passa para o sistema o serviço que foi consumido.</td>
+   <td>2. Sistema diminui a quantidade disponível do serviço consumido.</td>
 </tr>
 
 </table>
