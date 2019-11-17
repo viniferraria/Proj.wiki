@@ -134,5 +134,11 @@
 ![Fluxo Alternativo - Passo 3 - Não foram preenchidas todas as informações necessárias](https://user-images.githubusercontent.com/37910467/69013127-60448a80-095b-11ea-8da0-5b167258938c.jpg)
 
 <br>
+<h4>Diagrama de caso de Uso - Cadastra Convivente</h4>
 
+![Diagrama de Caso de Uso Cadastrar Convivente](https://user-images.githubusercontent.com/37910467/69014806-df8e8a00-096c-11ea-9a26-5a5956881b04.jpg)
+
+<br>
 <h4>Diagrama de Classes do Projeto</h4>
+
+![Diagrama de classes do Projeto](https://user-images.githubusercontent.com/37910467/69014792-bbcb4400-096c-11ea-9a5c-ba9c6d54756b.jpg)
