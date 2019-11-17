@@ -118,3 +118,5 @@
         <td><strong>6.</strong>Sistema continua no passo 3</td>
     </tr>
 </table>
+
+![Fluxo Alternativo - Passo 3 - Não foram preenchidas todas as informações necessárias](https://user-images.githubusercontent.com/37910467/69013127-60448a80-095b-11ea-8da0-5b167258938c.jpg)
