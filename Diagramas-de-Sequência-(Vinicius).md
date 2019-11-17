@@ -53,7 +53,7 @@
    <th>Ações do sistema</th>
 </tr>
 <tr>
-   <td>1.Ator realiza a leitura do QR Code da carteirinha do associado.</td>
+   <td>1.Funcionário realiza a leitura do QR Code da carteirinha do associado.</td>
    <td>2.Sistema procura pelo código no sistema.</td>
 </tr>
 
@@ -64,7 +64,7 @@
 
 <tr>
    <td></td>
-   <td>4.Sistema verifica se associado possui limite para o serviço.</td>
+   <td>4.Sistema verifica se associado possui disponibilidade para o serviço.</td>
 </tr>
 
 <tr>
@@ -85,7 +85,7 @@
    <th>Ações do sistema</th>
 </tr>
 <tr>
-   <td>1.Ator realiza a busca do associado através do nome.</td>
+   <td>1.Funcionário realiza a busca do associado através do nome.</td>
    <td>2.Sistema procura pelo nome no sistema.</td>
 </tr>
 
@@ -96,7 +96,7 @@
 
 <tr>
    <td></td>
-   <td>4.Sistema verifica se associado possui limite para o serviço.</td>
+   <td>4.Sistema verifica se associado possui disponibilidade para o serviço.</td>
 </tr>
 
 <tr>
@@ -117,7 +117,7 @@
    <th>Ações do sistema</th>
 </tr>
 <tr>
-   <td>1.Ator passa para o sistema o serviço foi consumido.</td>
+   <td>1.Funcionário passa para o sistema o serviço foi consumido.</td>
    <td>2.Sistema diminui a quantidade disponível do serviço consumido.</td>
 </tr>
 
