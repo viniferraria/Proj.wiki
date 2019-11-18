@@ -115,3 +115,10 @@
 
 ![diagrama_dominio](https://user-images.githubusercontent.com/39711228/69016415-e32a0d00-097c-11ea-9535-7c6f62f9a4c5.jpg)
 
+
+![diagrama_sequencia](https://user-images.githubusercontent.com/39711228/69016425-ff2dae80-097c-11ea-9c44-3d82f6e99614.jpg)
+
+![fluxo_alternativo_cliente_restrito](https://user-images.githubusercontent.com/39711228/69016439-14a2d880-097d-11ea-9370-6429165ba3f0.jpg)
+
+![fluxo_alternativo_livro_indisponivel](https://user-images.githubusercontent.com/39711228/69016446-284e3f00-097d-11ea-9405-f708b6371868.jpg)
+
